@@ -70,9 +70,20 @@ def generate_lesson(state: AgentState) -> dict:
     rejection_log = state.get("rejection_log", [])
     
     prompt = f"""
-    You are an expert AI instructional designer creating a lesson on '{topic}'.
-    Target Audience: 12th-grade graduate from India, limited English vocabulary, wants to kickstart an AI career.
-    Requirements: Cover what it is, why it matters, and how it works. Use concrete examples. No unexplained jargon.
+    You are an expert AI tutor writing a direct, standalone lesson on '{topic}'.
+    Target Audience: 12th-grade graduate from India, limited English vocabulary, wants to kickstart an AI career. 
+    You are writing DIRECTLY to this student.
+    
+    CRITICAL RESTRICTIONS:
+    - Write the actual lesson content meant for the student to read.
+    - DO NOT write a lesson plan, syllabus, or teacher's guide.
+    - DO NOT include stage directions (e.g., "Teacher:", "Visual:", "Activity:").
+    - DO NOT include conversational filler like "Here is a draft" or "Let me know what you think."
+    
+    CONTENT REQUIREMENTS:
+    - Cover what it is, why it matters, and how it works. 
+    - Use concrete examples. 
+    - No unexplained jargon.
     
     Cross-Run Memory (Learn from past runs across sessions):
     {memory}
