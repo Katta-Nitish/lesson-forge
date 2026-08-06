@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Runtime-generated cross-run memory
+# (Comment this line out if you want to commit eval_memory.json
+# as evidence of cross-run learning for the reviewer/demo.)
+# eval_memory.json
+
+# Logs
+*.log
